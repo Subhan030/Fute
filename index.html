@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Green Valley Residency</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Green Valley Residency</h1>
+    <p>Premium Homes for Modern Living</p>
+  </header>
+
+  <div class="container">
+
+    <section>
+      <h2>Property Details</h2>
+      <table>
+        <tr><td>Location</td><td>Whitefield, Bangalore</td></tr>
+        <tr><td>Property Type</td><td>2 BHK and 3 BHK Apartments</td></tr>
+        <tr><td>Starting Price</td><td>Rs. 75 Lakhs</td></tr>
+        <tr><td>Possession</td><td>December 2027</td></tr>
+        <tr><td>Developer</td><td>Green Valley Developers</td></tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>Property Image</h2>
+      <div class="img-box">Project Image Coming Soon</div>
+    </section>
+
+    <section>
+      <h2>About the Project</h2>
+      <p>Green Valley Residency is a premium residential project located in Whitefield, Bangalore. The project offers thoughtfully designed 2 BHK and 3 BHK homes with modern amenities, landscaped gardens, and excellent connectivity to IT parks, schools, hospitals, and shopping zones.</p>
+    </section>
+
+    <section>
+      <h2>Amenities</h2>
+      <ul id="amenityList">
+        <li>Swimming Pool</li><li>Clubhouse</li><li>Gym</li>
+        <li>Children's Play Area</li><li>Landscaped Garden</li>
+        <li>24/7 Security</li><li>Parking</li><li>Jogging Track</li>
+      </ul>
+      <input type="text" id="amenityInput" placeholder="Add new amenity" />
+      <button onclick="addAmenity()">Add Amenity</button>
+    </section>
+
+    <section>
+      <h2>Enquiry Form</h2>
+      <form id="enquiryForm" onsubmit="submitForm(event)">
+        <input type="text" id="name" placeholder="Full Name" /><br/>
+        <input type="email" id="email" placeholder="Email" /><br/>
+        <input type="tel" id="phone" placeholder="Phone Number" /><br/>
+        <select id="unit" onchange="showPrice()">
+          <option value="">Select Unit Type</option>
+          <option value="2BHK">2 BHK</option>
+          <option value="3BHK">3 BHK</option>
+        </select>
+        <p id="priceInfo"></p>
+        <textarea id="message" placeholder="Message" rows="4"></textarea><br/>
+        <button type="submit">Submit</button>
+        <p id="formMsg"></p>
+      </form>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>Green Valley Developers | Whitefield, Bangalore</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
